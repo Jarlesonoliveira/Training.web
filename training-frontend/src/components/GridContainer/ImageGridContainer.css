@@ -1,0 +1,9 @@
+.image-grid-container {
+	width: 100%;
+	max-width: 876px;
+	display: grid;
+	grid-template-columns: repeat(3, 272px);
+	gap: 15px 16px;
+	justify-items: center;
+	margin: 16px auto 0 auto;
+}

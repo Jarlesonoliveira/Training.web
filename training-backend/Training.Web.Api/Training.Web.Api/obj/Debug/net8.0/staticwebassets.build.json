@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "MGejczy0LdxkgnXAmmWt6PMrF/kMMzeQiU0ttki7lgY=",
+  "Source": "Training.Web.Api",
+  "BasePath": "_content/Training.Web.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

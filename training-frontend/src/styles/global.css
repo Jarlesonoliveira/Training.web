@@ -1,0 +1,45 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: #f5f5f5;
+	color: #333;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+:root {
+	--breakpoint-mobile: 480px;
+	--breakpoint-tablet: 768px;
+	--breakpoint-desktop: 1024px;
+
+	--font-size-mobile: 14px;
+	--font-size-tablet: 16px;
+	--font-size-desktop: 18px;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	font-size: var(--font-size-desktop);
+	margin: 0;
+	padding: 0;
+}
+
+@media (max-width: var(--breakpoint-desktop)) {
+	body {
+		font-size: var(--font-size-tablet);
+	}
+}
+
+@media (max-width: var(--breakpoint-tablet)) {
+	body {
+		font-size: var(--font-size-mobile);
+	}
+}

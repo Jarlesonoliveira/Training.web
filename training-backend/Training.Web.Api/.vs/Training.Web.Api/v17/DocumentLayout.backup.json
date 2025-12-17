@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\training-backend\\Training.Web.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\controllers\\partnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\controllers\\partnerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\models\\partnerlogomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\models\\partnerlogomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\controllers\\landingpagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\controllers\\landingpagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\service\\partnerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\service\\partnerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|c:\\projetos\\training-backend\\training.web.api\\training.web.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7A47982-4DD9-43CD-BCC3-BFA273877A7E}|Training.Web.Api\\Training.Web.Api.csproj|solutionrelative:training.web.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Training.Web.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:17:53.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\README.md",
+              "RelativeDocumentMoniker": "Training.Web.Api\\README.md",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\README.md",
+              "RelativeToolTip": "Training.Web.Api\\README.md",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-17T14:16:10.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Training.Web.Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:14:35.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LandingPageController.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\LandingPageController.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Controllers\\LandingPageController.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\LandingPageController.cs",
+              "RelativeToolTip": "Training.Web.Api\\Controllers\\LandingPageController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:13:55.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartnerLogoModel.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Models\\PartnerLogoModel.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Models\\PartnerLogoModel.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Models\\PartnerLogoModel.cs",
+              "RelativeToolTip": "Training.Web.Api\\Models\\PartnerLogoModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:55:25.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PartnerService.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Service\\PartnerService.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Service\\PartnerService.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Service\\PartnerService.cs",
+              "RelativeToolTip": "Training.Web.Api\\Service\\PartnerService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:26:15.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnersController.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\PartnersController.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Controllers\\PartnersController.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Controllers\\PartnersController.cs",
+              "RelativeToolTip": "Training.Web.Api\\Controllers\\PartnersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:45:33.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Training.Web.Api\\appsettings.json",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\appsettings.json",
+              "RelativeToolTip": "Training.Web.Api\\appsettings.json",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAD0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-09T22:51:58.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Training.Web.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T11:32:53.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Training.Web.Api\\Program.cs",
+              "ToolTip": "C:\\Projetos\\training-backend\\Training.Web.Api\\Training.Web.Api\\Program.cs",
+              "RelativeToolTip": "Training.Web.Api\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:56:31.361Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

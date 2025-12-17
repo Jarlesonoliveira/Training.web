@@ -1,0 +1,2 @@
+2025-10-20 15:05:39.708 -03:00 [INF] Initializing UI Database
+2025-10-20 15:05:44.884 -03:00 [INF] Saving healthchecks configuration to database
